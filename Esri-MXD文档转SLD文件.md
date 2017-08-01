@@ -10,3 +10,5 @@ ArcMap2SLD项目是用VB写的一个应用程序，本项目则在其基础上�
 * Visual Studio 2015
 
 # 使用说明
+* 具体ArcGIS的插件使用说明可以百度或者goolge
+
